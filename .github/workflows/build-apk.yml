@@ -44,7 +44,7 @@ jobs:
           cp index.html "$RUNNER_TEMP/app/www/"
           cd "$RUNNER_TEMP/app"
           npm init -y
-          npm i @capacitor/core@9 @capacitor/android@9 @capacitor/filesystem@9 @capacitor/share@9 @capacitor/app@9
+          npm i @capacitor/core@9 @capacitor/android@9 @capacitor/filesystem@9 @capacitor/share@9 @capacitor/app@9 @capacitor-mlkit/text-recognition@9
           npm i -D @capacitor/cli@9
           npx cap init "Rasyad Finance" com.rasyad.finance --web-dir=www
           npx cap add android
